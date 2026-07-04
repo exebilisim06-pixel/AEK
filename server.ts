@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import 'dotenv/config';
 import express from 'express';
 import * as path from 'path';
 import * as fs from 'fs';
@@ -25,7 +26,7 @@ declare global {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   // Middleware to support larger payloads for images/PDFs uploads (base64)
   app.use(express.json({ limit: '50mb' }));

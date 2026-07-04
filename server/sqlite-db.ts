@@ -284,17 +284,17 @@ class Database {
   }
 
   private initializeSeedData() {
-    const settingsCount = this.db.prepare('SELECT COUNT(*) as count FROM Settings').get().count as number;
+    const settingsCount = (this.db.prepare('SELECT COUNT(*) as count FROM Settings').get() as { count: number }).count;
     if (settingsCount === 0) {
       this.insertDefaultSettings();
     }
 
-    const adminCount = this.db.prepare('SELECT COUNT(*) as count FROM Admins').get().count as number;
+    const adminCount = (this.db.prepare('SELECT COUNT(*) as count FROM Admins').get() as { count: number }).count;
     if (adminCount === 0) {
       this.seedDefaultAdmins();
     }
 
-    const pagesCount = this.db.prepare('SELECT COUNT(*) as count FROM Pages').get().count as number;
+    const pagesCount = (this.db.prepare('SELECT COUNT(*) as count FROM Pages').get() as { count: number }).count;
     if (pagesCount === 0) {
       this.seedDefaultPages();
     }
@@ -406,7 +406,7 @@ class Database {
     try {
       const raw = fs.readFileSync(LEGACY_JSON_FILE, 'utf8');
       const legacy = JSON.parse(raw);
-      const bookCount = this.db.prepare('SELECT COUNT(*) AS count FROM Books').get().count as number;
+      const bookCount = (this.db.prepare('SELECT COUNT(*) AS count FROM Books').get() as { count: number }).count;
       if (bookCount > 0) return;
 
       const adminsRepo = new Repository<Admin>('Admins', this.db, ['IsActive']);
