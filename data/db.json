@@ -1,0 +1,448 @@
+{
+  "Admins": [
+    {
+      "Id": 1,
+      "Name": "Admin",
+      "Email": "admin",
+      "PasswordHash": "a48f0d4510515db87e024937a0b54395be75ef9b7415666779bb00c2e354e180",
+      "Role": "SuperAdmin",
+      "CreatedDate": "2026-07-03T20:20:27.959Z",
+      "IsActive": true
+    },
+    {
+      "Id": 2,
+      "Name": "Editör Kullanıcı",
+      "Email": "editor@aekyayincilik.com",
+      "PasswordHash": "MTY0MzY4MDA3Mg==",
+      "Role": "Editor",
+      "CreatedDate": "2026-07-03T20:20:27.959Z",
+      "IsActive": true
+    }
+  ],
+  "Categories": [
+    {
+      "Name": "Kitaplarımız",
+      "Slug": "kitaplar-m-z",
+      "Id": 2
+    }
+  ],
+  "Authors": [
+    {
+      "Name": "Ali Emir KARAALİ",
+      "Biography": "Ali Emir Karaali, felsefe, sosyoloji, iş dünyası ve edebiyat alanlarında eserler veren bir araştırmacı ve yazardır. Yazarın başlıca eserleri arasında \"Kırmızı Hat - Kaçakçılık Hikayeleri\" ve \"Sosyal & Teolojik Kavram ve Metinler\" yer alır. Kitaplarını incelemek ve eserlerine göz atmak için Kitapyurdu.com yazar sayfasını ziyaret edebilirsiniz.Ayrıca yazar, edebiyat ve felsefe dünyasına katkı sağlamak amacıyla kurulan AEK Yayıncılık'ın da kurucusudur. Edebi eserlerinde özellikle insan doğasını, bireyin içsel yolculuğunu ve toplumsal gerçeklikleri derinlemesine sorgular.Yazarın kitaplarına erişmek veya eserleri satın almak isterseniz:Kırmızı Hat - Kaçakçılık Hikayeleri: Devlet sınırları ve kaçakçılık hikayelerini ele alan eser için D&R platformundaki sayfasına bakabilirsiniz.",
+      "Photo": "/uploads/1783183286028-0j6vs8tf6.png",
+      "SocialLinks": {
+        "Twitter": "",
+        "LinkedIn": "",
+        "Website": ""
+      },
+      "Id": 1
+    }
+  ],
+  "Books": [
+    {
+      "Title": "Kırık Sadakat",
+      "AuthorId": 1,
+      "ISBN": "KIRIK01",
+      "CategoryId": 2,
+      "PublishDate": "2020-07-04",
+      "Description": "Kitabın Öne Çıkan Özellikleri Temel Konu: İhanete uğrayan bir kadının yaşadığı derin acılar, içsel sorgulamalar ve oğlu için hayata tutunma mücadelesi işlenir. Karakter Dinamikleri: Hikâyede ezber bozan karakter kesitlerine yer verilir. Örneğin, 'Lüks bir yalıda oturan din kültürü öğretmeni' gibi toplumsal kalıpları ve 'olmaz' denilen durumları sorgulatan karakter profilleri yer alır. Anlatım Tarzı: İnsanın kendi yolunu bulma çabasını, sessiz ama derin dönüşüm anlarını ve acının içinden geçerek yeniden ayağa kalkmayı anlatır.",
+      "CoverImage": "/uploads/1783183564792-5326mzycs.jpeg",
+      "PDFPreview": "",
+      "Featured": true,
+      "Active": true,
+      "Id": 1
+    },
+    {
+      "Title": "Kırmızı Hat - Kaçakçılık Hikayeleri",
+      "AuthorId": 1,
+      "ISBN": "KIRMIZI01",
+      "CategoryId": 2,
+      "PublishDate": "2021-02-08",
+      "Description": "Ali Emir Karaali'nin sınıraşan kasetlerini, göç yollarındaki belirsizliği ve kaçakçılık ağına dair derin gözlemlerini aktaran önemli bir eser.",
+      "CoverImage": "https://i.hizliresim.com/5q9sxmk.jpeg",
+      "PDFPreview": "",
+      "Featured": true,
+      "Active": true,
+      "Id": 2
+    },
+    {
+      "Title": "Serbest Bölgeler",
+      "AuthorId": 1,
+      "ISBN": "SERBEST01",
+      "CategoryId": 2,
+      "PublishDate": "2022-05-14",
+      "Description": "Türkiye'nin serbest bölgelerinin teorisi, pratiği ve uygulama sorunlarını araştıran, ekonomik ve sosyal boyutlarıyla bütüncül bir çalışma.",
+      "CoverImage": "/uploads/serbestbolgeler.jpeg",
+      "PDFPreview": "",
+      "Featured": true,
+      "Active": true,
+      "Id": 3
+    },
+    {
+      "Title": "Akademik-Ekonomik Sosyal İçerikli Makaleler",
+      "AuthorId": 1,
+      "ISBN": "MAKALE01",
+      "CategoryId": 2,
+      "PublishDate": "2023-10-20",
+      "Description": "Ali Emir Karaali'nin sosyo-ekonomik analizlerini, makale formatında derlediği uzman çalışmalarla okuyucuya sunan entelektüel bir eser.",
+      "CoverImage": "https://i.hizliresim.com/94eos0v.jpeg",
+      "PDFPreview": "",
+      "Featured": true,
+      "Active": true,
+      "Id": 4
+    }
+  ],
+  "News": [],
+  "Announcements": [],
+  "Slider": [],
+  "Pages": [
+    {
+      "Id": 1,
+      "Title": "Hakkımızda",
+      "Slug": "hakkimizda",
+      "Content": "DENEME DENEME DENEME",
+      "SeoTitle": "Hakkımızda | AEK Yayıncılık",
+      "SeoDescription": ""
+    },
+    {
+      "Id": 2,
+      "Title": "Yayın İlkeleri ve Hakem Süreci",
+      "Slug": "yayin-ilkeleri",
+      "Content": "",
+      "SeoTitle": "Yayın İlkeleri & Akademik Hakem Süreci | AEK Yayıncılık",
+      "SeoDescription": ""
+    },
+    {
+      "Id": 3,
+      "Title": "KVKK Aydınlatma Metni",
+      "Slug": "kvkk",
+      "Content": "",
+      "SeoTitle": "KVKK Aydınlatma Metni | AEK Yayıncılık",
+      "SeoDescription": ""
+    },
+    {
+      "Id": 4,
+      "Title": "Gizlilik Politikası",
+      "Slug": "gizlilik-politikasi",
+      "Content": "",
+      "SeoTitle": "Gizlilik Politikası | AEK Yayıncılık",
+      "SeoDescription": ""
+    },
+    {
+      "Id": 5,
+      "Title": "Çerez Politikası",
+      "Slug": "cerez-politikasi",
+      "Content": "",
+      "SeoTitle": "Çerez Politikası | AEK Yayıncılık",
+      "SeoDescription": ""
+    }
+  ],
+  "ContactMessages": [
+    {
+      "Name": "asasdas",
+      "Email": "smertozkaya06@gmail.com",
+      "Phone": "34634634634",
+      "Subject": "Genel Bilgi Talebi",
+      "Message": "asfsdgsdgsdgs",
+      "CreatedDate": "2026-07-03T21:15:54.620Z",
+      "IsRead": false,
+      "Id": 1
+    }
+  ],
+  "Gallery": [],
+  "Testimonials": [],
+  "Partners": [],
+  "Settings": {
+    "CompanyName": "AEK Yayıncılık Ltd. Şti.",
+    "Logo": "https://i.hizliresim.com/cyh9hdc.jpeg",
+    "Phone": "",
+    "Email": "",
+    "Address": "",
+    "GoogleMap": "",
+    "Facebook": "",
+    "Instagram": "",
+    "LinkedIn": "",
+    "Youtube": "",
+    "Twitter": "",
+    "WhatsApp": "",
+    "SeoTitle": "AEK Yayıncılık | Akademik, Tarih, Sosyoloji ve Kültür Yayınları",
+    "SeoDescription": "Akademik hakemli kitaplar, tarih, sosyoloji, felsefe, hukuk ve çağdaş edebiyat eserlerinin prestijli yayın adresi.",
+    "Favicon": "https://i.hizliresim.com/cyh9hdc.jpeg"
+  },
+  "AdminLogs": [
+    {
+      "Id": 1,
+      "AdminEmail": "smertozkaya06@gmail.com",
+      "Action": "Database Initialize",
+      "Details": "Database successfully initialized as a clean, production-ready environment.",
+      "Timestamp": "2026-07-03T20:20:27.959Z"
+    },
+    {
+      "AdminEmail": "admin@gmail.com",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:25:31.529Z",
+      "Id": 2
+    },
+    {
+      "AdminEmail": "smertozkaya06@gmail.com",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:25:45.685Z",
+      "Id": 3
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:34:15.180Z",
+      "Id": 4
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:34:28.217Z",
+      "Id": 5
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:34:33.722Z",
+      "Id": 6
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:34:48.518Z",
+      "Id": 7
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:34:56.870Z",
+      "Id": 8
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:36:00.492Z",
+      "Id": 9
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:36:29.402Z",
+      "Id": 10
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T20:38:32.761Z",
+      "Id": 11
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Success",
+      "Details": "Sisteme giriş yapıldı.",
+      "Timestamp": "2026-07-03T20:40:10.542Z",
+      "Id": 12
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Success",
+      "Details": "Sisteme giriş yapıldı.",
+      "Timestamp": "2026-07-03T20:40:34.606Z",
+      "Id": 13
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Author",
+      "Details": "Yeni yazar eklendi: sdfsdfdf",
+      "Timestamp": "2026-07-03T20:40:39.881Z",
+      "Id": 14
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Book",
+      "Details": "Yeni kitap eklendi: sdfsdfdfsdf",
+      "Timestamp": "2026-07-03T20:40:50.335Z",
+      "Id": 15
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Success",
+      "Details": "Sisteme giriş yapıldı.",
+      "Timestamp": "2026-07-03T20:41:26.456Z",
+      "Id": 16
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Delete Book",
+      "Details": "Kitap silindi: sdfsdfdfsdf",
+      "Timestamp": "2026-07-03T20:41:30.010Z",
+      "Id": 17
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Delete Author",
+      "Details": "Yazar silindi: sdfsdfdf",
+      "Timestamp": "2026-07-03T20:41:36.185Z",
+      "Id": 18
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Book",
+      "Details": "Yeni kitap eklendi: ghjhjhj",
+      "Timestamp": "2026-07-03T20:41:51.566Z",
+      "Id": 19
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Delete Book",
+      "Details": "Kitap silindi: ghjhjhj",
+      "Timestamp": "2026-07-03T20:41:57.252Z",
+      "Id": 20
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T21:12:04.178Z",
+      "Id": 21
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Failed",
+      "Details": "Geçersiz giriş denemesi.",
+      "Timestamp": "2026-07-03T21:12:12.005Z",
+      "Id": 22
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Login Success",
+      "Details": "Sisteme giriş yapıldı.",
+      "Timestamp": "2026-07-03T21:12:23.998Z",
+      "Id": 23
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Category",
+      "Details": "Yeni kategori eklendi: deneme",
+      "Timestamp": "2026-07-03T21:13:03.267Z",
+      "Id": 24
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Update Page",
+      "Details": "Sayfa güncellendi: Hakkımızda",
+      "Timestamp": "2026-07-03T21:13:15.662Z",
+      "Id": 25
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Update Page",
+      "Details": "Sayfa güncellendi: Hakkımızda",
+      "Timestamp": "2026-07-03T21:13:53.694Z",
+      "Id": 26
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Author",
+      "Details": "Yeni yazar eklendi: aLİ",
+      "Timestamp": "2026-07-03T21:14:07.497Z",
+      "Id": 27
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "File Upload",
+      "Details": "Dosya yüklendi: WhatsApp Image 2026-07-01 at 17.59.14 (1).jpeg -> 1783113259103-r9wp1qcun.jpeg",
+      "Timestamp": "2026-07-03T21:14:19.103Z",
+      "Id": 28
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "File Upload",
+      "Details": "Dosya yüklendi: WhatsApp Image 2026-07-01 at 17.59.14 (1).jpeg -> 1783113274593-kejopsn6t.jpeg",
+      "Timestamp": "2026-07-03T21:14:34.594Z",
+      "Id": 29
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Book",
+      "Details": "Yeni kitap eklendi: FSDFGSDFSDF",
+      "Timestamp": "2026-07-03T21:14:43.978Z",
+      "Id": 30
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Delete Book",
+      "Details": "Kitap silindi: FSDFGSDFSDF",
+      "Timestamp": "2026-07-04T16:39:49.627Z",
+      "Id": 31
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Delete Author",
+      "Details": "Yazar silindi: aLİ",
+      "Timestamp": "2026-07-04T16:40:27.568Z",
+      "Id": 32
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "File Upload",
+      "Details": "Dosya yüklendi: ASDASD.png -> 1783183286028-0j6vs8tf6.png",
+      "Timestamp": "2026-07-04T16:41:26.029Z",
+      "Id": 33
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Author",
+      "Details": "Yeni yazar eklendi: Ali Emir KARAALİ",
+      "Timestamp": "2026-07-04T16:42:30.598Z",
+      "Id": 34
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Category",
+      "Details": "Yeni kategori eklendi: Kitaplarımız",
+      "Timestamp": "2026-07-04T16:42:55.557Z",
+      "Id": 35
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Create Book",
+      "Details": "Yeni kitap eklendi: Kırık Sadakat",
+      "Timestamp": "2026-07-04T16:45:44.579Z",
+      "Id": 36
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "File Upload",
+      "Details": "Dosya yüklendi: WhatsApp Image 2026-07-04 at 19.32.46.jpeg -> 1783183564792-5326mzycs.jpeg",
+      "Timestamp": "2026-07-04T16:46:04.793Z",
+      "Id": 37
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "File Upload",
+      "Details": "Dosya yüklendi: WhatsApp Image 2026-07-04 at 19.32.49.jpeg -> 1783185993195-h3jangtdq.jpeg",
+      "Timestamp": "2026-07-04T17:26:33.196Z",
+      "Id": 38
+    },
+    {
+      "AdminEmail": "admin",
+      "Action": "Delete Category",
+      "Details": "Kategori silindi: deneme",
+      "Timestamp": "2026-07-04T18:07:39.915Z",
+      "Id": 39
+    }
+  ]
+}

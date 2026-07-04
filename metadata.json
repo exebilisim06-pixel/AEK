@@ -1,0 +1,6 @@
+{
+  "name": "AEK Yayıncılık",
+  "description": "AEK Yayıncılık kurumsal web sitesi ve modern yönetim paneli uygulaması. Akademik, tarih ve sosyoloji yayıncılığı portalı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
